@@ -15,6 +15,14 @@ A Filament **4.x and 5.x** panel plugin for creating, scheduling, restoring, exp
 - clean up old dumps
 - get a Filament bell notification and a queued email when work finishes
 
+## Live demo
+
+https://spiggle.skillbobby.com
+
+**Email:** demo@spiggle.net  
+**Password:** password
+
+
 ## Requirements
 
 | Package | Version |
